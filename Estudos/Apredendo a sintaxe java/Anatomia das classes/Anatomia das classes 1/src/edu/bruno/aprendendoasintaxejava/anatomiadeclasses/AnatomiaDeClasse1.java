@@ -26,7 +26,7 @@ public class AnatomiaDeClasse1
             
             String nome = nomeCompleto("Bruno", "Gomes");
             
-            System.out.println(nome);
+             System.out.println(nome);
 
             String edu = "Eduardo";
             String pa = "Pães";
