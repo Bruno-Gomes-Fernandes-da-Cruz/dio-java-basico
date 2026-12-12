@@ -1,18 +1,11 @@
-## Getting Started
+## Olá, seja bem vindo!
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Este repositório do Github é um estudo do curso "Formação Java Developer" da plataforma DIO.
 
-## Folder Structure
+## Assuntos
+Neste projeto eu irei aprender e documentar muitos assuntos de programação Java como sintaxe básica, operadores até assuntos mais avançados.
 
-The workspace contains two folders by default, where:
+## Objetivo
+Meu objetivo é aprender o máximo dessa linguagem, pois é uma linguagem robusta e boa para aprendizado, podendo me ajudar a aprender outras linguagens de programação de forma rápida. Ademais, o principal motivo para aprende-la é porque é uma linguagem extremamente popular e usada no mercado, o que torna o meu foco em estudar ela já que o meu objetivo é conseguir logo um emprego como júnior ou estagiário. Logo em seguida de terminar o curso, eu irei, se não precisar aprender mais assuntos sobre o Java, aprender SQL, JavaScript,CSS e talvez Docker; quero aprender estes assunto, pois são muito pedidos em vagas de desenvolvedor Java back-end e full-stack.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
